@@ -8,7 +8,7 @@ const Login = () => {
     const router = useRouter();
 
     const backgroundStyle = {
-        backgroundImage: "url('https://images.unsplash.com/photo-1528732224075-b4235a3d7065?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZXllJTIwY2FyZXxlbnwwfHwwfHx8MA%3D%3D')",
+        backgroundImage: "url('/images/Eyeimage.jpg')",
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         height: '100vh',
@@ -61,6 +61,16 @@ const Login = () => {
                     </div>
                     <button type="submit" className="btn btn-primary w-100">Login</button>
                 </form>
+                <div className="text-center mt-3">
+                    <span>Don't have an account? </span>
+                    <button
+                        type="button"
+                        className="btn btn-link p-0 align-baseline"
+                        onClick={() => router.push('/signup')}
+                    >
+                        Sign up
+                    </button>
+                </div>
             </div>
         </div>
     );
